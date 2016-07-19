@@ -1,4 +1,4 @@
 This is the wiki page for CitySourcing Project GeofenceServer
 
-* Installation Details
-* Server Structure
+* [Installation](https://github.com/CMUChimpsLab/GeofenceServer/wiki/Installation/)
+* Structure
