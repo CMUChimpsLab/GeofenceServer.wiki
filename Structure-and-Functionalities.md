@@ -21,4 +21,4 @@ The Geofence Server is built on Node.js with express module. The server responds
 **/db/task-respond**
 * Method: POST
 * Submits a response to a task
-* Body Parameters: userId, taskId, [[taskResponses](https://github.com/CMUChimpsLab/CrowdsourcingApp/blob/master/app/src/main/java/com/dhchoi/crowdsourcingapp/activities/TaskCompleteActivity.javaL242-L263)]
+* Body Parameters: userId, taskId, [[taskResponses](https://github.com/CMUChimpsLab/CrowdsourcingApp/blob/master/app/src/main/java/com/dhchoi/crowdsourcingapp/activities/TaskCompleteActivity.java#L242-L263)]
