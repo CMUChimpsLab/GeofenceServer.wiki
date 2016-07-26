@@ -1,3 +1,5 @@
+[Back](https://github.com/CMUChimpsLab/GeofenceServer/wiki/)
+
 Environment:
 
 * Node: 6.2.0^
@@ -10,7 +12,3 @@ Install modules:
 Run server:
 
     npm start
-
-<br/>
-<br/>
-[Back](https://github.com/CMUChimpsLab/GeofenceServer/wiki/)
