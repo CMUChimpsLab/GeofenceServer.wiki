@@ -28,4 +28,22 @@ The server responds to the following requests on port 3000:
 **/db/task-sync**
 * Method: GET
 * Syncs changes between local storage and server database, returns a change log
-* Query parameters: lastUpdated
+* Query Parameters: lastUpdated
+
+**/db/task-fetch**
+* Method: GET
+* Pulls a single task from server
+* Query Parameters: taskId
+
+**/db/task-deactivate/{taskId}**
+* Method: GET
+* Deactivate a task
+
+**/db/task-delete/{taskId}**
+* Method: GET
+* Delete a task permanently
+
+**/db/response-fetch**
+* Method: GET
+* Fetch all responses to a task
+* Query Parameters: taskId
