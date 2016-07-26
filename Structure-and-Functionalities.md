@@ -1,4 +1,6 @@
-The Geofence Server is built on Node.js with express module. The server responds to the following requests:
+The Geofence Server is built on Node.js with express module. 
+
+The server responds to the following requests on port 3000:
 
 ## User
 **/db/user-fetch**
@@ -22,3 +24,8 @@ The Geofence Server is built on Node.js with express module. The server responds
 * Method: POST
 * Submits a response to a task
 * Body Parameters: userId, taskId, [[taskResponses](https://github.com/CMUChimpsLab/CrowdsourcingApp/blob/master/app/src/main/java/com/dhchoi/crowdsourcingapp/activities/TaskCompleteActivity.java#L242-L263)]
+
+**/db/task-sync**
+* Method: GET
+* Syncs changes between local storage and server database, returns a change log
+* Query parameters: lastUpdated
