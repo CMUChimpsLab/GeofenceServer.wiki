@@ -1,4 +1,3 @@
-# Server Structure and Functionalities
 The Geofence Server is built on Node.js with express module. The server responds to the following requests:
 
 ## User
