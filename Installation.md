@@ -1,5 +1,3 @@
-# Installation
-
 Environment:
 
 * Node: 6.2.0^
