@@ -47,3 +47,5 @@ The server responds to the following requests on port 3000:
 * Method: GET
 * Fetch all responses to a task
 * Query Parameters: taskId
+
+[Back](https://github.com/CMUChimpsLab/GeofenceServer/wiki/)
