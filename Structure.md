@@ -57,7 +57,7 @@ To send update notifications to client apps, write a separate update.js file uti
         method: "POST",
         json: true, // this automatically adds "Content-Type": "application/json" to header
         headers: {
-            "Authorization": "key=Whatever-the-latest-key-is"
+            "Authorization": "key=whatever-the-latest-key-is"
         }
     }
 
