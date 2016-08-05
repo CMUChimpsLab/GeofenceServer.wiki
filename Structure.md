@@ -57,7 +57,7 @@ To send update notifications to client apps, write a separate update.js file uti
         method: "POST",
         json: true, // this automatically adds "Content-Type": "application/json" to header
         headers: {
-            "Authorization": "key=AIzaSyCQxcGQCyk6XyUoJcuFNLmC5ddNR0xJAu8"
+            "Authorization": "key=Whatever-the-latest-key-is"
         }
     }
 
@@ -65,7 +65,7 @@ To send update notifications to client apps, write a separate update.js file uti
         to: "/topics/global",
         data: {
             update: "1",
-            version: "12"
+            version: "{Version}"
         }
     }
 
