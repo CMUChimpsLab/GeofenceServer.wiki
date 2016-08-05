@@ -48,4 +48,31 @@ The server responds to the following requests on port 3000:
 * Fetch all responses to a task
 * Query Parameters: taskId
 
+## Update
+To send update notifications to client apps, write a separate update.js file utilizing code below
+
+    const request = require('request');
+    options = {
+        url: "https://gcm-http.googleapis.com/gcm/send",
+        method: "POST",
+        json: true, // this automatically adds "Content-Type": "application/json" to header
+        headers: {
+            "Authorization": "key=AIzaSyCQxcGQCyk6XyUoJcuFNLmC5ddNR0xJAu8"
+        }
+    }
+
+    options.body = {
+        to: "/topics/global",
+        data: {
+            update: "1",
+            version: "12"
+        }
+    }
+
+    request(options, function(err, res, body) {
+        if (err) {
+            console.error(err);
+        }
+    });
+
 [Back](https://github.com/CMUChimpsLab/GeofenceServer/wiki/)
